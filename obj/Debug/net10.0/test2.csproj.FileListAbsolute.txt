@@ -1,0 +1,14 @@
+C:\Users\samue\OneDrive\Desktop\VScode\C#_tests\test2\obj\Debug\net10.0\test2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\samue\OneDrive\Desktop\VScode\C#_tests\test2\obj\Debug\net10.0\test2.AssemblyInfoInputs.cache
+C:\Users\samue\OneDrive\Desktop\VScode\C#_tests\test2\obj\Debug\net10.0\test2.AssemblyInfo.cs
+C:\Users\samue\OneDrive\Desktop\VScode\C#_tests\test2\obj\Debug\net10.0\test2.csproj.CoreCompileInputs.cache
+C:\Users\samue\OneDrive\Desktop\VScode\C#_tests\test2\bin\Debug\net10.0\test2.exe
+C:\Users\samue\OneDrive\Desktop\VScode\C#_tests\test2\bin\Debug\net10.0\test2.deps.json
+C:\Users\samue\OneDrive\Desktop\VScode\C#_tests\test2\bin\Debug\net10.0\test2.runtimeconfig.json
+C:\Users\samue\OneDrive\Desktop\VScode\C#_tests\test2\bin\Debug\net10.0\test2.dll
+C:\Users\samue\OneDrive\Desktop\VScode\C#_tests\test2\bin\Debug\net10.0\test2.pdb
+C:\Users\samue\OneDrive\Desktop\VScode\C#_tests\test2\obj\Debug\net10.0\test2.dll
+C:\Users\samue\OneDrive\Desktop\VScode\C#_tests\test2\obj\Debug\net10.0\refint\test2.dll
+C:\Users\samue\OneDrive\Desktop\VScode\C#_tests\test2\obj\Debug\net10.0\test2.pdb
+C:\Users\samue\OneDrive\Desktop\VScode\C#_tests\test2\obj\Debug\net10.0\test2.genruntimeconfig.cache
+C:\Users\samue\OneDrive\Desktop\VScode\C#_tests\test2\obj\Debug\net10.0\ref\test2.dll
